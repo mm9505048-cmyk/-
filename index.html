@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>تعبئة بيانات البطاقة الذكية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h1>تعبئة بيانات البطاقة الذكية</h1>
+
+    <form action="insert.php" method="POST">
+
+        <input type="text" name="full_name" placeholder="الاسم الكامل" required>
+
+        <input type="text" name="card_number" placeholder="رقم البطاقه القديمه" required>
+
+        <input type="date" name="birth_date">
+
+        <input type="text" name="phone" placeholder="رقم الهاتف">
+
+        <input type="email" name="email" placeholder="البريد الإلكتروني">
+
+        <input type="text" name="address" placeholder="العنوان">
+
+        <input type="text" name="city" placeholder="المدينة">
+
+        <button type="submit">إرسال البيانات</button>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
